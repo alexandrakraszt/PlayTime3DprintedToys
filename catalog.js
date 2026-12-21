@@ -371,14 +371,13 @@ window.PLAYTIME_CATALOG = {
       "id": "water-bottle",
       "name": "Sticlă de apă cu spirale",
       "category": "Joc de rol",
-      "price": 49,
+      "price": 35,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "O sticlă de jucărie, imprimată 3D, cu capac colorat și piese spiralate albastre.",
       "images": [
         "assets/water-bottle-original-1.webp"
       ],
-      "color": "#deedf4",
       "colorParts": [
         {
           "name": "Culoare",
@@ -395,7 +394,8 @@ window.PLAYTIME_CATALOG = {
             "alb"
           ]
         }
-      ]
+      ],
+      "color": "#deedf4"
     },
     {
       "id": "red-bottle",
