@@ -6,7 +6,75 @@ window.PLAYTIME_CATALOG = {
     "email": "alexandrakrasztel@gmail.com",
     "formsubmitId": "",
     "whatsapp": "",
-    "demo": false
+    "demo": false,
+    "adminPinHash": "",
+    "colors": [
+      {
+        "id": "galben",
+        "name": "Galben",
+        "hex": "#c79f4e",
+        "image": "assets/colors/galben.webp"
+      },
+      {
+        "id": "portocaliu",
+        "name": "Portocaliu",
+        "hex": "#f1881f",
+        "image": "assets/colors/portocaliu.webp"
+      },
+      {
+        "id": "roz-coral",
+        "name": "Roz coral",
+        "hex": "#dc6564",
+        "image": "assets/colors/roz-coral.webp"
+      },
+      {
+        "id": "rosu",
+        "name": "Roșu",
+        "hex": "#c7525c",
+        "image": "assets/colors/rosu.webp"
+      },
+      {
+        "id": "bej",
+        "name": "Bej",
+        "hex": "#c8b39c",
+        "image": "assets/colors/bej.webp"
+      },
+      {
+        "id": "verde-menta",
+        "name": "Verde mentă",
+        "hex": "#639a6f",
+        "image": "assets/colors/verde-menta.webp"
+      },
+      {
+        "id": "verde-salvie",
+        "name": "Verde salvie",
+        "hex": "#8b9682",
+        "image": "assets/colors/verde-salvie.webp"
+      },
+      {
+        "id": "albastru-denim",
+        "name": "Albastru denim",
+        "hex": "#596c84",
+        "image": "assets/colors/albastru-denim.webp"
+      },
+      {
+        "id": "verde-petrol",
+        "name": "Verde petrol",
+        "hex": "#344347",
+        "image": "assets/colors/verde-petrol.webp"
+      },
+      {
+        "id": "alb",
+        "name": "Alb",
+        "hex": "#cbcbcc",
+        "image": "assets/colors/alb.webp"
+      },
+      {
+        "id": "maro",
+        "name": "Maro",
+        "hex": "#7b4a2e"
+      }
+    ]
   },
   "products": [
     {
@@ -21,7 +89,30 @@ window.PLAYTIME_CATALOG = {
         "assets/ice-cream-original-1.webp",
         "assets/ice-cream-original-2.webp"
       ],
-      "color": "#f6dce5"
+      "color": "#f6dce5",
+      "colorParts": [
+        {
+          "name": "Cornet",
+          "colors": [
+            "galben",
+            "maro"
+          ]
+        },
+        {
+          "name": "Înghețată",
+          "colors": [
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "flower-donut",
@@ -36,7 +127,24 @@ window.PLAYTIME_CATALOG = {
         "assets/donut-original-panel-2.webp",
         "assets/donut-original-panel-3.webp"
       ],
-      "color": "#fce5d2"
+      "color": "#fce5d2",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "spiral-pear",
@@ -50,7 +158,24 @@ window.PLAYTIME_CATALOG = {
         "assets/spiral-pear-original-1.webp",
         "assets/spiral-pear-original-2.webp"
       ],
-      "color": "#fff0c8"
+      "color": "#fff0c8",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "pumpkin-pie",
@@ -64,7 +189,24 @@ window.PLAYTIME_CATALOG = {
         "assets/pumpkin-pie-original-1.webp",
         "assets/pumpkin-pie-original-2.webp"
       ],
-      "color": "#f0e2fa"
+      "color": "#f0e2fa",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "corn",
@@ -78,7 +220,24 @@ window.PLAYTIME_CATALOG = {
         "assets/corn-original-1.webp",
         "assets/corn-original-2.webp"
       ],
-      "color": "#fceabe"
+      "color": "#fceabe",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "star",
@@ -93,7 +252,24 @@ window.PLAYTIME_CATALOG = {
         "assets/star-original-2.webp",
         "assets/star-original-3.webp"
       ],
-      "color": "#fceabe"
+      "color": "#fceabe",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "breakfast-set",
@@ -108,7 +284,24 @@ window.PLAYTIME_CATALOG = {
         "assets/breakfast-set-original-2.webp",
         "assets/breakfast-set-original-3.webp"
       ],
-      "color": "#e2efd9"
+      "color": "#e2efd9",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "milk-carton",
@@ -123,7 +316,24 @@ window.PLAYTIME_CATALOG = {
         "assets/milk-carton-original-2.webp",
         "assets/milk-carton-original-3.webp"
       ],
-      "color": "#deedf4"
+      "color": "#deedf4",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "egg",
@@ -136,7 +346,24 @@ window.PLAYTIME_CATALOG = {
       "images": [
         "assets/egg-original-1.webp"
       ],
-      "color": "#fff0cc"
+      "color": "#fff0cc",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "avocado",
@@ -151,7 +378,24 @@ window.PLAYTIME_CATALOG = {
         "assets/avocado-original-2.webp",
         "assets/avocado-original-3.webp"
       ],
-      "color": "#dcead4"
+      "color": "#dcead4",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "water-bottle",
@@ -164,7 +408,24 @@ window.PLAYTIME_CATALOG = {
       "images": [
         "assets/water-bottle-original-1.webp"
       ],
-      "color": "#deedf4"
+      "color": "#deedf4",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "red-bottle",
@@ -178,7 +439,24 @@ window.PLAYTIME_CATALOG = {
         "assets/red-bottle-original-1.webp",
         "assets/red-bottle-original-2.webp"
       ],
-      "color": "#f8e0de"
+      "color": "#f8e0de",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     },
     {
       "id": "pasta-set",
@@ -192,7 +470,24 @@ window.PLAYTIME_CATALOG = {
         "assets/pasta-set-original-1.webp",
         "assets/pasta-set-original-2.webp"
       ],
-      "color": "#f9e3ed"
+      "color": "#f9e3ed",
+      "colorParts": [
+        {
+          "name": "Culoare",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        }
+      ]
     }
   ]
 };

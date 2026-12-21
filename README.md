@@ -15,9 +15,9 @@ Deschide `index.html` într-un browser modern sau pornește un server web static
 
 ## Actualizarea produselor și a stocului
 
-- În demo, apasă **Administrare produse** din subsolul paginii.
-- Pentru magazinul publicat, deschide adresa magazinului cu parametrul `?manage=1`. Acesta deschide un editor local, nu un cont de administrator protejat.
-- Adaugă, editează sau șterge jucării. Completează prețul în lei, categoria, stocul disponibil, termenul de realizare la comandă, descrierea și maximum 12 fotografii. Poți încărca imagini sau indica adrese HTTPS ori căi către imagini din assets.
+- Administrarea este ascunsă. Deschide adresa magazinului cu `?admin` (de exemplu `https://alexandrakraszt.github.io/PlayTime3DprintedToys/?admin`) sau apasă de 5 ori rapid pe sigla din subsolul paginii, apoi introdu PIN-ul. La prima accesare setezi PIN-ul (4–12 cifre); îl poți schimba din **Setări magazin și comenzi**. PIN-ul doar ascunde editorul: site-ul public se modifică numai prin contul GitHub.
+- Pentru fiecare produs definește părțile colorabile (ex. „Cornet” și „Înghețată”) și bifează culorile permise pentru fiecare parte. O parte cu o singură culoare este fixă. Clientul alege câte o culoare pentru fiecare parte, iar alegerile apar în coș și în comanda trimisă pe e-mail. Paleta (`settings.colors` din `catalog.js`, cu mostrele din `assets/colors/`) se poate completa din **Paleta de culori**.
+- Adaugă, editează sau șterge jucării. Completează prețul în RON, categoria, stocul disponibil, termenul de realizare la comandă, descrierea și maximum 12 fotografii. Poți încărca imagini sau indica adrese HTTPS ori căi către imagini din assets.
 - Salvează produsul pentru a-l vedea în browser. Stocul disponibil este separat de producția la comandă; se pot comanda și jucării cu stoc zero.
 - Apasă **Exportă catalog.js**, înlocuiește fișierul din repository-ul GitHub și salvează modificarea (commit). GitHub Pages va publica noul catalog.
 - Exportă periodic o copie JSON. O poți importa pe alt dispozitiv. Dacă este necesar, apasă **Restaurează catalogul publicat** pentru a elimina modificările locale.
