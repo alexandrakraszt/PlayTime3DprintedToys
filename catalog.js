@@ -316,7 +316,7 @@ window.PLAYTIME_CATALOG = {
       ],
       "colorParts": [
         {
-          "name": "Culoare Cutie",
+          "name": "Cutie",
           "colors": [
             "galben",
             "portocaliu",
@@ -331,7 +331,7 @@ window.PLAYTIME_CATALOG = {
           ]
         },
         {
-          "name": "Culoare decoratii cutie",
+          "name": "Decoratii cutie",
           "colors": [
             "galben",
             "portocaliu",
