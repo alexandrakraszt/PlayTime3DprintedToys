@@ -129,10 +129,9 @@ window.PLAYTIME_CATALOG = {
         "assets/donut-original-panel-2.webp",
         "assets/donut-original-panel-3.webp"
       ],
-      "color": "#fce5d2",
       "colorParts": [
         {
-          "name": "Culoare",
+          "name": "Culoare crema gogoasa",
           "colors": [
             "galben",
             "portocaliu",
@@ -146,7 +145,8 @@ window.PLAYTIME_CATALOG = {
             "alb"
           ]
         }
-      ]
+      ],
+      "color": "#fce5d2"
     },
     {
       "id": "spiral-pear",
