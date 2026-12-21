@@ -464,10 +464,9 @@ window.PLAYTIME_CATALOG = {
         "assets/pasta-set-original-1.webp",
         "assets/pasta-set-original-2.webp"
       ],
-      "color": "#f9e3ed",
       "colorParts": [
         {
-          "name": "Culoare",
+          "name": "Culoare cutie paste",
           "colors": [
             "galben",
             "portocaliu",
@@ -481,7 +480,8 @@ window.PLAYTIME_CATALOG = {
             "alb"
           ]
         }
-      ]
+      ],
+      "color": "#f9e3ed"
     }
   ]
 };
