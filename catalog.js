@@ -282,10 +282,9 @@ window.PLAYTIME_CATALOG = {
         "assets/breakfast-set-original-2.webp",
         "assets/breakfast-set-original-3.webp"
       ],
-      "color": "#e2efd9",
       "colorParts": [
         {
-          "name": "Culoare",
+          "name": "Culoare cutie cereale",
           "colors": [
             "galben",
             "portocaliu",
@@ -299,7 +298,8 @@ window.PLAYTIME_CATALOG = {
             "alb"
           ]
         }
-      ]
+      ],
+      "color": "#e2efd9"
     },
     {
       "id": "milk-carton",
