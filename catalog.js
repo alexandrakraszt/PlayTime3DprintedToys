@@ -7,7 +7,7 @@ window.PLAYTIME_CATALOG = {
     "formsubmitId": "",
     "whatsapp": "",
     "demo": false,
-    "adminPinHash": "",
+    "adminPinHash": "31bf4e65738001f4a156897455843a01c35a6adfa0c658d297df6ff9a584c8e0",
     "colors": [
       {
         "id": "galben",
@@ -79,9 +79,9 @@ window.PLAYTIME_CATALOG = {
   "products": [
     {
       "id": "ice-cream",
-      "name": "Duo de înghețate",
+      "name": "Inghetata Fidget",
       "category": "Joc de rol",
-      "price": 59,
+      "price": 20,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "Două înghețate în nuanțe de roz și albastru, cu o formă extensibilă de explorat. Jucării colorate, imprimate 3D.",
@@ -89,12 +89,12 @@ window.PLAYTIME_CATALOG = {
         "assets/ice-cream-original-1.webp",
         "assets/ice-cream-original-2.webp"
       ],
-      "color": "#f6dce5",
       "colorParts": [
         {
           "name": "Cornet",
           "colors": [
             "galben",
+            "bej",
             "maro"
           ]
         },
@@ -109,10 +109,12 @@ window.PLAYTIME_CATALOG = {
             "verde-salvie",
             "albastru-denim",
             "verde-petrol",
-            "alb"
+            "alb",
+            "maro"
           ]
         }
-      ]
+      ],
+      "color": "#f6dce5"
     },
     {
       "id": "flower-donut",
