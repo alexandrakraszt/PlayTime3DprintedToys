@@ -198,7 +198,7 @@ window.PLAYTIME_CATALOG = {
       "id": "corn",
       "name": "Porumb cu boabe detașabile",
       "category": "Joc de rol",
-      "price": 55,
+      "price": 45,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "Un știulete de porumb imprimat 3D, alcătuit din inele de boabe care se pot scoate de pe tija centrală.",
@@ -206,24 +206,8 @@ window.PLAYTIME_CATALOG = {
         "assets/corn-original-1.webp",
         "assets/corn-original-2.webp"
       ],
-      "color": "#fceabe",
-      "colorParts": [
-        {
-          "name": "Culoare",
-          "colors": [
-            "galben",
-            "portocaliu",
-            "roz-coral",
-            "rosu",
-            "bej",
-            "verde-menta",
-            "verde-salvie",
-            "albastru-denim",
-            "verde-petrol",
-            "alb"
-          ]
-        }
-      ]
+      "colorParts": [],
+      "color": "#fceabe"
     },
     {
       "id": "star",
