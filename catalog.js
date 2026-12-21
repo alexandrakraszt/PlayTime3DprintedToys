@@ -339,7 +339,7 @@ window.PLAYTIME_CATALOG = {
       "id": "avocado",
       "name": "Avocado cu sâmbure spiralat",
       "category": "Jucării senzoriale",
-      "price": 45,
+      "price": 35,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "O jumătate de avocado cu interior verde și sâmbure roz, spiralat, care se poate deplasa pe traseul central.",
@@ -348,24 +348,8 @@ window.PLAYTIME_CATALOG = {
         "assets/avocado-original-2.webp",
         "assets/avocado-original-3.webp"
       ],
-      "color": "#dcead4",
-      "colorParts": [
-        {
-          "name": "Culoare",
-          "colors": [
-            "galben",
-            "portocaliu",
-            "roz-coral",
-            "rosu",
-            "bej",
-            "verde-menta",
-            "verde-salvie",
-            "albastru-denim",
-            "verde-petrol",
-            "alb"
-          ]
-        }
-      ]
+      "colorParts": [],
+      "color": "#dcead4"
     },
     {
       "id": "water-bottle",
