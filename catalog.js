@@ -152,7 +152,7 @@ window.PLAYTIME_CATALOG = {
       "id": "spiral-pear",
       "name": "Pară spiralată",
       "category": "Jucării senzoriale",
-      "price": 35,
+      "price": 25,
       "stock": 0,
       "lead": "1–3 zile",
       "description": "O pară galbenă care se deschide într-o spirală flexibilă. Închide-o și întinde-o din nou.",
@@ -160,24 +160,8 @@ window.PLAYTIME_CATALOG = {
         "assets/spiral-pear-original-1.webp",
         "assets/spiral-pear-original-2.webp"
       ],
-      "color": "#fff0c8",
-      "colorParts": [
-        {
-          "name": "Culoare",
-          "colors": [
-            "galben",
-            "portocaliu",
-            "roz-coral",
-            "rosu",
-            "bej",
-            "verde-menta",
-            "verde-salvie",
-            "albastru-denim",
-            "verde-petrol",
-            "alb"
-          ]
-        }
-      ]
+      "colorParts": [],
+      "color": "#fff0c8"
     },
     {
       "id": "pumpkin-pie",
