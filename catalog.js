@@ -177,7 +177,7 @@ window.PLAYTIME_CATALOG = {
       ],
       "colorParts": [
         {
-          "name": "Culoare Tava",
+          "name": "Tava",
           "colors": [
             "galben",
             "portocaliu",
@@ -192,7 +192,7 @@ window.PLAYTIME_CATALOG = {
           ]
         },
         {
-          "name": "Culoare Crema Prajitura",
+          "name": "Crema Prajitura",
           "colors": [
             "galben",
             "portocaliu",
