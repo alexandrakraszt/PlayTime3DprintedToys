@@ -3,9 +3,10 @@ window.PLAYTIME_CATALOG = {
   "settings": {
     "shopName": "PlayTimeToys",
     "pickup": "Predare personală, stabilită de comun acord",
-    "email": "",
+    "email": "alexandrakrasztel@gmail.com",
+    "formsubmitId": "",
     "whatsapp": "",
-    "demo": true
+    "demo": false
   },
   "products": [
     {
