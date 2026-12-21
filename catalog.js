@@ -229,7 +229,7 @@ window.PLAYTIME_CATALOG = {
       "id": "star",
       "name": "Steluță flexibilă",
       "category": "Jucării senzoriale",
-      "price": 45,
+      "price": 35,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "O steluță galbenă, flexibilă, formată din elemente articulate. Se poate îndoi, răsuci și atinge pentru a explora textura.",
@@ -238,10 +238,24 @@ window.PLAYTIME_CATALOG = {
         "assets/star-original-2.webp",
         "assets/star-original-3.webp"
       ],
-      "color": "#fceabe",
       "colorParts": [
         {
-          "name": "Culoare",
+          "name": "Culoare Stea",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        },
+        {
+          "name": "Culoare baza",
           "colors": [
             "galben",
             "portocaliu",
@@ -255,7 +269,8 @@ window.PLAYTIME_CATALOG = {
             "alb"
           ]
         }
-      ]
+      ],
+      "color": "#fceabe"
     },
     {
       "id": "breakfast-set",
