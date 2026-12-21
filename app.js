@@ -17,7 +17,7 @@
   let catalog = (canEdit()&&localCatalog()) || clone(base);
   let cart = getLocal(CART_KEY, {});
   if(!cart || Array.isArray(cart)||typeof cart!=='object')cart={};
-  let filter = 'Toate jucăriile', query='', step='cart', order=null, detailId=null, detailImage=0, detailColor='', pinFails=0, pinLockUntil=0, brandClicks=[], toastTimer, lastFocus=null, adminImages=[];
+  let filter = 'Toate jucăriile', query='', step='cart', order=null, detailId=null, detailImage=0, detailColor='', pinFails=0, pinLockUntil=0, brandClicks=[], brandTimer, toastTimer, lastFocus=null, adminImages=[];
   const settings = () => catalog.settings;
   const products = () => catalog.products;
   const product = id => products().find(p => p.id===id);
@@ -156,6 +156,6 @@
   $('search').addEventListener('input',e=>{query=e.target.value;renderStore();});
   $('scrim').addEventListener('click',closeCart);
   document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('cartDrawer').hidden)closeCart();if(e.key==='Tab'&&!$('cartDrawer').hidden){const options=[...$('cartDrawer').querySelectorAll('button:not(:disabled),a[href],input,textarea,select')].filter(x=>!x.hidden&&x.getClientRects().length);if(!options.length)return;if(e.shiftKey&&document.activeElement===options[0]){e.preventDefault();options.at(-1).focus();}else if(!e.shiftKey&&document.activeElement===options.at(-1)){e.preventDefault();options[0].focus();}}});
-  document.querySelector('.footer-brand').addEventListener('click',e=>{const now=Date.now();brandClicks=[...brandClicks.filter(t=>now-t<3000),now];if(brandClicks.length>=5){e.preventDefault();brandClicks=[];openAdmin();}});
+  document.querySelector('.footer-brand').addEventListener('click',e=>{e.preventDefault();clearTimeout(brandTimer);const now=Date.now();brandClicks=[...brandClicks.filter(t=>now-t<3000),now];if(brandClicks.length>=5){brandClicks=[];openAdmin();}else brandTimer=setTimeout(()=>{brandClicks=[];scrollTo({top:0,behavior:'smooth'});},800);});
   renderStore();if(adminRequested){history.replaceState(null,'',location.pathname+location.hash);openAdmin();}
 })();
