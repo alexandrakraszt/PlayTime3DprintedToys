@@ -401,7 +401,7 @@ window.PLAYTIME_CATALOG = {
       "id": "red-bottle",
       "name": "Sticlă cu spirale roșii",
       "category": "Joc de rol",
-      "price": 49,
+      "price": 30,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "O sticlă albă de jucărie, cu capac roșu și piese spiralate detașabile, vizibile prin fanta laterală.",
@@ -409,10 +409,9 @@ window.PLAYTIME_CATALOG = {
         "assets/red-bottle-original-1.webp",
         "assets/red-bottle-original-2.webp"
       ],
-      "color": "#f8e0de",
       "colorParts": [
         {
-          "name": "Culoare",
+          "name": "Culoare Sticla",
           "colors": [
             "galben",
             "portocaliu",
@@ -425,8 +424,22 @@ window.PLAYTIME_CATALOG = {
             "verde-petrol",
             "alb"
           ]
+        },
+        {
+          "name": "Culoare Capac",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "alb"
+          ]
         }
-      ]
+      ],
+      "color": "#f8e0de"
     },
     {
       "id": "pasta-set",
