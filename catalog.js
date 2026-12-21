@@ -167,7 +167,7 @@ window.PLAYTIME_CATALOG = {
       "id": "pumpkin-pie",
       "name": "Plăcintă cu dovleac",
       "category": "Joc de rol",
-      "price": 69,
+      "price": 65,
       "stock": 0,
       "lead": "3–5 zile",
       "description": "O plăcintă portocalie, cu margine ondulată, decorațiuni de frișcă și o felie detașabilă.",
@@ -175,10 +175,9 @@ window.PLAYTIME_CATALOG = {
         "assets/pumpkin-pie-original-1.webp",
         "assets/pumpkin-pie-original-2.webp"
       ],
-      "color": "#f0e2fa",
       "colorParts": [
         {
-          "name": "Culoare",
+          "name": "Culoare Tava",
           "colors": [
             "galben",
             "portocaliu",
@@ -191,8 +190,22 @@ window.PLAYTIME_CATALOG = {
             "verde-petrol",
             "alb"
           ]
+        },
+        {
+          "name": "Culoare Crema Prajitura",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim"
+          ]
         }
-      ]
+      ],
+      "color": "#f0e2fa"
     },
     {
       "id": "corn",
