@@ -229,7 +229,7 @@ window.PLAYTIME_CATALOG = {
       "id": "star",
       "name": "Steluță flexibilă",
       "category": "Jucării senzoriale",
-      "price": 35,
+      "price": 45,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "O steluță galbenă, flexibilă, formată din elemente articulate. Se poate îndoi, răsuci și atinge pentru a explora textura.",
