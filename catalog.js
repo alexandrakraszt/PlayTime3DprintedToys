@@ -13,7 +13,7 @@ window.PLAYTIME_CATALOG = {
       "name": "Duo de înghețate",
       "category": "Joc de rol",
       "price": 59,
-      "stock": 1,
+      "stock": 0,
       "lead": "2–4 zile",
       "description": "Două înghețate în nuanțe de roz și albastru, cu o formă extensibilă de explorat. Jucării colorate, imprimate 3D.",
       "images": [
@@ -42,7 +42,7 @@ window.PLAYTIME_CATALOG = {
       "name": "Pară spiralată",
       "category": "Jucării senzoriale",
       "price": 35,
-      "stock": 2,
+      "stock": 0,
       "lead": "1–3 zile",
       "description": "O pară galbenă care se deschide într-o spirală flexibilă. Închide-o și întinde-o din nou.",
       "images": [
