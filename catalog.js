@@ -237,7 +237,7 @@ window.PLAYTIME_CATALOG = {
       ],
       "colorParts": [
         {
-          "name": "Culoare Stea",
+          "name": "Stea",
           "colors": [
             "galben",
             "portocaliu",
@@ -252,7 +252,7 @@ window.PLAYTIME_CATALOG = {
           ]
         },
         {
-          "name": "Culoare baza",
+          "name": "Baza Stea",
           "colors": [
             "galben",
             "portocaliu",
