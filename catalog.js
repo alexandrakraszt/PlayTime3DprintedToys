@@ -308,7 +308,7 @@ window.PLAYTIME_CATALOG = {
       "id": "milk-carton",
       "name": "Cutie de lapte",
       "category": "Joc de rol",
-      "price": 59,
+      "price": 45,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "O cutie de lapte de jucărie, albă și albastră, cu capac detașabil, decor cu văcuță și piese spiralate.",
@@ -317,10 +317,24 @@ window.PLAYTIME_CATALOG = {
         "assets/milk-carton-original-2.webp",
         "assets/milk-carton-original-3.webp"
       ],
-      "color": "#deedf4",
       "colorParts": [
         {
-          "name": "Culoare",
+          "name": "Culoare Cutie",
+          "colors": [
+            "galben",
+            "portocaliu",
+            "roz-coral",
+            "rosu",
+            "bej",
+            "verde-menta",
+            "verde-salvie",
+            "albastru-denim",
+            "verde-petrol",
+            "alb"
+          ]
+        },
+        {
+          "name": "Culoare decoratii cutie",
           "colors": [
             "galben",
             "portocaliu",
@@ -334,7 +348,8 @@ window.PLAYTIME_CATALOG = {
             "alb"
           ]
         }
-      ]
+      ],
+      "color": "#deedf4"
     },
     {
       "id": "egg",
