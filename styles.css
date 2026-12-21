@@ -45,3 +45,6 @@
 .palette-item .swatch{width:28px;height:28px;border-radius:8px}
 .palette-item .text-btn{margin-left:auto;font-size:.78rem}
 .palette-form input[type=color]{height:44px;padding:4px}
+.publish-status:empty{display:none}
+.publish-status{background:#f4f8f4;border-radius:10px;padding:8px 10px}
+.publish-status.publish-error{background:#fbeeee;color:#a2474d}
