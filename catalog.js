@@ -284,7 +284,7 @@ window.PLAYTIME_CATALOG = {
       ],
       "colorParts": [
         {
-          "name": "Culoare cutie cereale",
+          "name": "Cutie cereale",
           "colors": [
             "galben",
             "portocaliu",
