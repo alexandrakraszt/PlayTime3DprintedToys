@@ -468,7 +468,6 @@ window.PLAYTIME_CATALOG = {
         {
           "name": "Culoare cutie paste",
           "colors": [
-            "galben",
             "portocaliu",
             "roz-coral",
             "rosu",
