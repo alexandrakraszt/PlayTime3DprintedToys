@@ -437,7 +437,7 @@ window.PLAYTIME_CATALOG = {
       ],
       "colorParts": [
         {
-          "name": "Culoare Sticla",
+          "name": "Sticla",
           "colors": [
             "galben",
             "portocaliu",
@@ -452,7 +452,7 @@ window.PLAYTIME_CATALOG = {
           ]
         },
         {
-          "name": "Culoare Capac",
+          "name": "Capac",
           "colors": [
             "galben",
             "portocaliu",
