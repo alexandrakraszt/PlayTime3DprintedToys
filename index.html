@@ -12,8 +12,8 @@
   <header class="header">
     <div class="shell header-inner">
       <a href="#" class="brand" aria-label="PlayTimeToys – Acasă"><span class="brandmark" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span>PlayTime<span class="brand-accent">Toys</span><sup>✦</sup></span></a>
-      <nav class="nav" aria-label="Meniu principal"><a href="#shop">Magazin</a><a href="#how">Cum comanzi</a></nav>
-      <button id="cartHeader" class="cart-button" data-action="cart" type="button"><span class="bag-icon" aria-hidden="true"></span><span>Coș</span><span id="cartCount" class="count">0</span></button>
+      <nav class="nav" aria-label="Meniu principal"><a href="#shop">Magazin</a><a href="#how" data-cart-only>Cum comanzi</a></nav>
+      <div class="header-actions"><button id="likesHeader" class="cart-button likes-button" data-action="likes" type="button"><span class="heart" aria-hidden="true">♥</span><span>Preferate</span><span id="likesCount" class="count">0</span></button><button id="cartHeader" class="cart-button" data-action="cart" type="button"><span class="bag-icon" aria-hidden="true"></span><span>Coș</span><span id="cartCount" class="count">0</span></button></div>
     </div>
   </header>
   <main>
@@ -22,7 +22,7 @@
         <p class="eyebrow"><span class="mini-star">✦</span> CREATE CU GRIJĂ, LA COMANDĂ</p>
         <h1 id="hero-title">Mai multă <span>joacă.</span></h1>
         <p class="hero-description">Jucării colorate, imprimate 3D, pentru micii exploratori. Alege jucăria preferată, iar noi o imprimăm pentru tine.</p>
-        <div class="hero-actions"><a class="button primary" href="#shop">Descoperă jucăriile</a><a class="quiet-link" href="#how">Cum comanzi</a></div>
+        <div class="hero-actions"><a class="button primary" href="#shop">Descoperă jucăriile</a><a class="quiet-link" href="#how" data-cart-only>Cum comanzi</a></div>
         <div class="hero-note"><span class="tiny-dot"></span> Predare personală · Fără livrare prin curier</div>
       </div>
       <div class="hero-visual">
@@ -31,11 +31,11 @@
       </div>
     </section>
     <section id="shop" class="shell shop" aria-labelledby="shop-title">
-      <div class="section-top"><div><h2 id="shop-title">Alege jucăria preferată</h2><p>Alege jucăria, apoi stabilim împreună când ne întâlnim.</p><p class="donation-note">Jucăriile nu au un preț fix: pentru fiecare există o <strong>donație recomandată</strong>. Donațiile primite acoperă costul filamentului pentru imprimarea de jucării noi.</p></div><div class="search-wrap"><label class="sr-only" for="search">Caută jucării</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Caută o jucărie" autocomplete="off"></div></div>
+      <div class="section-top"><div><h2 id="shop-title">Alege jucăria preferată</h2><p data-cart-only>Alege jucăria, apoi stabilim împreună când ne întâlnim.</p><p data-likes-only>Apasă „Îmi place” pe jucăriile care îți plac. Le găsești oricând la <strong>Preferate</strong>, de unde poți descărca lista.</p><p class="donation-note" data-price-only>Jucăriile nu au un preț fix: pentru fiecare există o <strong>donație recomandată</strong>. Donațiile primite acoperă costul filamentului pentru imprimarea de jucării noi.</p></div><div class="search-wrap"><label class="sr-only" for="search">Caută jucării</label><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Caută o jucărie" autocomplete="off"></div></div>
       <div class="filter-row"><div id="filters" class="filters" aria-label="Filtrează produsele"></div><span id="resultCount" class="result-count"></span></div>
       <div id="productGrid" class="products" aria-live="polite"></div>
     </section>
-    <section id="how" class="shell how" aria-labelledby="how-title">
+    <section id="how" data-cart-only class="shell how" aria-labelledby="how-title">
       <div class="how-heading"><h2 id="how-title">De la imprimantă, în mâinile celor mici</h2><p>Comanzi simplu și rapid.</p></div>
       <div class="steps">
         <div><span class="step-icon rose">♡</span><h3>Alege jucăria</h3><p>Alege jucăriile preferate și adaugă-le în coș.</p></div>
