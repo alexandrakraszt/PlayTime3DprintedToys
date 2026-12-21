@@ -35,3 +35,13 @@
 .pin-dialog #pinContent{padding:22px}
 .pin-error{color:var(--accent-dark);font-size:.85rem;min-height:1.2em;margin:0}
 .pin-dialog .manage-header{padding:0 0 14px;margin-bottom:4px}
+.color-fixed{display:flex;align-items:center;gap:10px;margin:14px 0 0;color:var(--ink);font-size:.9rem}
+.color-fixed .swatch{width:32px;height:32px;border-radius:9px}
+.part-editor{border:1px solid var(--line);border-radius:12px;padding:12px;margin:10px 0}
+.part-head{display:flex;gap:10px;align-items:center;margin-bottom:10px}
+.part-head input{flex:1}
+.palette-list{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:8px;margin:4px 0 14px}
+.palette-item{display:flex;align-items:center;gap:8px;font-size:.88rem}
+.palette-item .swatch{width:28px;height:28px;border-radius:8px}
+.palette-item .text-btn{margin-left:auto;font-size:.78rem}
+.palette-form input[type=color]{height:44px;padding:4px}
