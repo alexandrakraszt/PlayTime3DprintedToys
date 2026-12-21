@@ -81,7 +81,7 @@ window.PLAYTIME_CATALOG = {
       "id": "ice-cream",
       "name": "Inghetata Fidget",
       "category": "Joc de rol",
-      "price": 20,
+      "price": 25,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "Două înghețate în nuanțe de roz și albastru, cu o formă extensibilă de explorat. Jucării colorate, imprimate 3D.",
