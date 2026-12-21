@@ -341,31 +341,15 @@ window.PLAYTIME_CATALOG = {
       "id": "egg",
       "name": "Ou cu albuș flexibil",
       "category": "Joc de rol",
-      "price": 35,
+      "price": 25,
       "stock": 0,
       "lead": "2–4 zile",
       "description": "Un ou de jucărie cu coajă albă care se desface, dezvăluind un albuș articulat și un gălbenuș galben.",
       "images": [
         "assets/egg-original-1.webp"
       ],
-      "color": "#fff0cc",
-      "colorParts": [
-        {
-          "name": "Culoare",
-          "colors": [
-            "galben",
-            "portocaliu",
-            "roz-coral",
-            "rosu",
-            "bej",
-            "verde-menta",
-            "verde-salvie",
-            "albastru-denim",
-            "verde-petrol",
-            "alb"
-          ]
-        }
-      ]
+      "colorParts": [],
+      "color": "#fff0cc"
     },
     {
       "id": "avocado",
