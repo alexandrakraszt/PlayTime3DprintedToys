@@ -131,7 +131,7 @@ window.PLAYTIME_CATALOG = {
       ],
       "colorParts": [
         {
-          "name": "Culoare crema gogoasa",
+          "name": "Crema gogoasa",
           "colors": [
             "galben",
             "portocaliu",
